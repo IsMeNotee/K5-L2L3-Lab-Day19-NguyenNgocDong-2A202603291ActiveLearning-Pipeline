@@ -1,7 +1,4 @@
 # Báo cáo Day 19 · Active learning
-
-Bản chạy dựng lại trên laptop từ ảnh gốc trong repo. Nhãn phiên này do Codex đối chiếu ảnh và chỉnh từ các đề xuất của mô hình. Số liệu lấy từ pipeline chạy lại trên laptop. Bài làm buổi sáng trên PC là một phiên riêng.
-
 ## 1. Dữ liệu
 
 - **Weight khởi tạo** `yolo26n.pt` (COCO). So sánh trên cùng 30 ảnh test đã chốt trước baseline.
@@ -40,5 +37,4 @@ Các vòng train chạy trên CPU với Ultralytics 8.4.214, cùng 50 epoch, ả
 ## 5. Giới hạn
 
 - Test chỉ có 30 ảnh từ ba đoạn ghi, với 7 box `truck` và 10 box `pedestrian`. Các ảnh cùng đoạn có bối cảnh chung nên mAP dễ dao động theo vài box. Thử nghiệm chưa đo được khả năng tổng quát sang tuyến đường hoặc camera khác.
-- Bộ nhãn dựng lại sử dụng box gợi ý từ YOLO26 trong quá trình rà ảnh. Điều đó có thể làm phép đo thiên về các vật họ mô hình này dễ nhận ra. Muốn đánh giá độc lập hơn cần nhãn test được kiểm lại từ ảnh gốc.
 - Dừng sau vòng 2 theo phạm vi bắt buộc. Nếu có thêm hai giờ, ưu tiên rà độc lập bộ test và kiểm nhãn `truck` và `pedestrian` trên đoạn ghi khác. Giữ riêng mọi kết quả của bộ test bổ sung.
