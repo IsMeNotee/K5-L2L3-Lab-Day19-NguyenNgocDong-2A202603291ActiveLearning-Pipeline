@@ -1,5 +1,7 @@
 # Báo cáo Day 19 · Active learning
 
+Bản chạy dựng lại trên laptop từ ảnh gốc trong repo. Nhãn phiên này do Codex đối chiếu ảnh và chỉnh từ các đề xuất của mô hình. Bài làm buổi sáng trên PC là một phiên riêng. Các vòng train tiếp theo đang chạy.
+
 Giữ các đề mục và điền nội dung vào từng chỗ trống. Nếu chưa có dữ liệu, điền `N/A` và lý do. Giữ thông tin cá nhân ngoài báo cáo.
 
 ## 1. Dữ liệu
